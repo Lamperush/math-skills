@@ -3,9 +3,13 @@ Objectives
 The purpose of this project is for you to calculate the following:
 
 Average
+
 Median
+
 Variance
+
 Standard Deviation
+
 Instructions
 
 Your program must be able to read from a file and print the result of each statistic mentioned above. In other words, your program must be able to read the data present in the path passed as argument. The data in the file will be presented as the following example:
@@ -39,7 +43,11 @@ You can choose the language in which you want to build your program.
 This project will help you learn about:
 
 Statistics and Mathematics
+
 Average
+
 Median
+
 Variance
+
 Standard Deviation
