@@ -1,54 +1,45 @@
-# math-skills
-Description
-This project is a statistical analysis tool written in Go. It reads a population data set from a text file and calculates four key statistical metrics: Average, Median, Variance, and Standard Deviation.
-
-The program is designed to process data where each value is presented on a new line, representing a statistical population.
-
 Objectives
-The primary goal of this project was to implement mathematical formulas for:
 
-Average (Mean)
+The purpose of this project is for you to calculate the following:
 
-Median (Handling both even and odd data sets)
-
-Variance (Population variance)
-
+Average
+Median
+Variance
 Standard Deviation
+Instructions
 
-Installation
-Ensure you have Go installed on your system.
+Your program must be able to read from a file and print the result of each statistic mentioned above. In other words, your program must be able to read the data present in the path passed as argument. The data in the file will be presented as the following example:
 
-Clone or download this repository.
-
-Navigate to the project directory.
-
-Usage
-To run the program, provide the path to your data file (e.g., data.txt) as a command-line argument:
-
-Bash
-go run main.go data.txt
-Data Format
-
-The input file should contain one integer per line, like so:
-
-Plaintext
 189
 113
 121
 114
+145
+110
 ...
-Implementation Details
-Rounding: All final results are rounded to the nearest integer before being displayed, as per the project requirements.
+This data represents a statistical population: each line contains one value.
 
-Precision: Calculations for Variance and Standard Deviation are performed using float64 to maintain high precision before the final rounding step.
+To run your program a command similar to this one will be used if your project is made in Go:
 
-Sorting: The program utilizes the sort package to accurately determine the Median of the data set.
+$> go run your-program.go data.txt
+After reading the file, your program must execute each of the calculations asked above and print the results in the following manner (the following numbers are only examples):
+
+Average: 35
+Median: 4
+Variance: 5
+Standard Deviation: 65
+Please note that the values are rounded integers.
 
 Testing
-To verify the results against the auditor's expected output:
 
-Run the provided script to generate a random data set: ./bin/math-skills.
+Your program will be tested by an auditor who will run a program provided by us. This program creates a random data set of numbers and prints the result. The auditor job is to compare how your program performed.
 
-Run this program using the generated data.txt.
+You can choose the language in which you want to build your program.
 
-Compare the outputs for accuracy.
+This project will help you learn about:
+
+Statistics and Mathematics
+Average
+Median
+Variance
+Standard Deviation
