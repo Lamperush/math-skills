@@ -35,6 +35,10 @@ func main() {
 		}
 		numbers = append(numbers, val)
 	}
+	if len(numbers) == 0 {
+		fmt.Println("Error. No data to calculate.")
+		return
+	}
 	sort.Float64s(numbers)
 	sum, count := getSum(numbers)
 
