@@ -20,8 +20,7 @@ func main() {
 		fmt.Println("Error. File input is incorrect.")
 		return
 	}
-	data := string(input)
-	lines := strings.Split(data, "\n")
+	lines := strings.Split(string(input), "\n")
 
 	var numbers []float64
 
@@ -51,28 +50,10 @@ func main() {
 	}
 	variance := sumOfSubs / float64((count))
 	// finding standard deviation
-	STD := math.Sqrt(variance)
+	standardDeviation := math.Sqrt(variance)
 
 	fmt.Printf("Average: %.0f\n", average)
 	fmt.Printf("Median: %.0f\n", median)
 	fmt.Printf("Variance: %.0f\n", variance)
-	fmt.Printf("Standard Deviation: %.0f\n", STD)
-}
-
-func findMed(numbers []float64, count int) float64 {
-	if count%2 == 0 {
-		average := (numbers[count/2] + numbers[(count/2)-1]) / 2
-		return average
-	}
-	return numbers[count/2]
-}
-
-func getSum(numbers []float64) (float64, int) {
-	total := 0.0
-	count := 0
-	for _, num := range numbers {
-		total += num
-		count++
-	}
-	return total, count
+	fmt.Printf("Standard Deviation: %.0f\n", standardDeviation)
 }
